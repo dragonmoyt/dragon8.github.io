@@ -1,0 +1,1 @@
+Amanda v66 — original media restored. Extract ZIP and upload index.html, game.js, style.css and the entire assets folder to repository root. Do not upload the ZIP itself. Three.js requires internet. Use a local HTTP server or GitHub Pages.
